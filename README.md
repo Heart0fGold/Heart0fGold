@@ -85,8 +85,6 @@ I only block if I get uncomfortable or if you piss me off, Idgaf.
 </details>
 
 
-
-
 <details closed>
   <summary>$\color{#EFBB55}{･\ ⟢\ ⋮\ Ponytown\ ◞ ☆}$</summary>
 
@@ -122,12 +120,10 @@ Usually is seen together with Danny ([@Ham-milton](https://github.com/Ham-milton
 <details closed>
    <summary>$\color{#EFBB55}{･\ ⟢\ ⋮\ Letter\ ◞ ☆}$</summary>
 
-<img align="right" width="200" 
+<img align="right" width="300" 
 src="https://files.catbox.moe/dg09a8.png"> $\color{#f6f0ff}{\text{♡︎}}$ [𝗛𝗮𝗺-𝗺𝗶𝗹𝘁𝗼𝗻](https://github.com/Ham-milton) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗘𝘁𝗵𝗮𝗻](https://github.com/Heart0fGold)
 
-$\color{#e0c9ff}{\text{𝘏𝘦𝘭𝘭𝘰 𝘵𝘩𝘦𝘳𝘦, 𝘭𝘢𝘥! 𝘐'𝘮 𝘳𝘦𝘢𝘭𝘭𝘺 𝘨𝘭𝘢𝘥 𝘵𝘩𝘢𝘵 𝘐 𝘮𝘦𝘵 𝘢𝘯𝘥 𝘣𝘦𝘤𝘢𝘮𝘦 𝘧𝘳𝘪𝘦𝘯𝘥𝘴 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶. 𝘐 𝘢𝘭𝘸𝘢𝘺𝘴 𝘸𝘢𝘪𝘵 𝘧𝘰𝘳 𝘺𝘰𝘶 𝘵𝘰 𝘣𝘦𝘤𝘰𝘮𝘦 𝘰𝘯𝘭𝘪𝘯𝘦. 𝘠𝘰𝘶}}$
-$\color{#ccbfff}{\text{𝘣𝘳𝘪𝘨𝘩𝘵𝘦𝘯 𝘶𝘱 𝘮𝘺 𝘥𝘢𝘺 𝘦𝘷𝘦𝘳𝘺𝘵𝘪𝘮𝘦 𝘸𝘦 𝘤𝘩𝘢𝘵 𝘢𝘯𝘥 𝘐 𝘧𝘦𝘦𝘭 𝘴𝘰 𝘫𝘰𝘺𝘰𝘶𝘴 𝘦𝘢𝘤𝘩 𝘵𝘪𝘮𝘦!! 𝘐 𝘢𝘥𝘮𝘪𝘳𝘦𝘥 𝘺𝘰𝘶 𝘢𝘴 𝘸𝘦𝘭𝘭, 𝘫𝘢? 𝘛𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘣𝘦𝘪𝘯𝘨}}$
-$\color{#afa4f5}{\text{𝘸𝘪𝘵𝘩 𝘮𝘦 𝘶𝘯𝘵𝘪𝘭 𝘯𝘰𝘸.}}$
+$\color{#e0c9ff}{\text{𝘏𝘦𝘭𝘭𝘰 𝘵𝘩𝘦𝘳𝘦, 𝘭𝘢𝘥! 𝘐'𝘮 𝘳𝘦𝘢𝘭𝘭𝘺 𝘨𝘭𝘢𝘥 𝘵𝘩𝘢𝘵 𝘐 𝘮𝘦𝘵 𝘢𝘯𝘥 𝘣𝘦𝘤𝘢𝘮𝘦 𝘧𝘳𝘪𝘦𝘯𝘥𝘴 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶. 𝘐 𝘢𝘭𝘸𝘢𝘺𝘴 𝘸𝘢𝘪𝘵 𝘧𝘰𝘳 𝘺𝘰𝘶 𝘵𝘰 𝘣𝘦𝘤𝘰𝘮𝘦 𝘰𝘯𝘭𝘪𝘯𝘦. 𝘠𝘰𝘶}}$ $\color{#ccbfff}{\text{𝘣𝘳𝘪𝘨𝘩𝘵𝘦𝘯 𝘶𝘱 𝘮𝘺 𝘥𝘢𝘺 𝘦𝘷𝘦𝘳𝘺𝘵𝘪𝘮𝘦 𝘸𝘦 𝘤𝘩𝘢𝘵 𝘢𝘯𝘥 𝘐 𝘧𝘦𝘦𝘭 𝘴𝘰 𝘫𝘰𝘺𝘰𝘶𝘴 𝘦𝘢𝘤𝘩 𝘵𝘪𝘮𝘦!! 𝘐 𝘢𝘥𝘮𝘪𝘳𝘦𝘥 𝘺𝘰𝘶 𝘢𝘴 𝘸𝘦𝘭𝘭, 𝘫𝘢? 𝘛𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘣𝘦𝘪𝘯𝘨}}$ $\color{#afa4f5}{\text{𝘸𝘪𝘵𝘩 𝘮𝘦 𝘶𝘯𝘵𝘪𝘭 𝘯𝘰𝘸.}}$ $\color{#8b7ee0}{\text{𝘋𝘰𝘯'𝘵 𝘦𝘯𝘷𝘺 𝘰𝘵𝘩𝘦𝘳𝘴.. 𝘠𝘰𝘶 𝘸𝘪𝘭𝘭 𝘢𝘭𝘸𝘢𝘺𝘴 𝘣𝘦 𝘢𝘸𝘦𝘴𝘰𝘮𝘦 𝘪𝘯 𝘮𝘺 𝘦𝘺𝘦𝘴, 𝘭𝘢𝘥. 𝘐'𝘮 𝘵𝘳𝘶𝘭𝘺 𝘨𝘳𝘢𝘵𝘦𝘧𝘶𝘭 𝘵𝘰 𝘩𝘢𝘷𝘦 𝘺𝘰𝘶.}}$ $\color{#796cd9}{\text{𝘔𝘺 𝘵𝘳𝘶𝘦 𝘢𝘯𝘥 𝘣𝘦𝘴𝘵 𝘮𝘢𝘵𝘦, 𝘐𝘤𝘩 𝘭𝘪𝘦𝘣𝘦 𝘥𝘪𝘤𝘩!}}$
 
 
 
