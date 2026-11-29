@@ -154,7 +154,7 @@ src="https://files.catbox.moe/dg09a8.png"> ♡︎ [𝗛𝗮𝗺-𝗺𝗶𝗹𝘁
 src="https://files.catbox.moe/2hwd16.png">
 
 
-♡︎ [𝗛𝗲𝗮𝗿𝘁𝟬𝗳𝗚𝗼𝗹𝗱](https://github.com/𝗛𝗲𝗮𝗿𝘁𝟬𝗳𝗚𝗼𝗹𝗱) 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 [𝐃𝐚𝐧𝐢𝐞𝐥](https://github.com/Ham-milton)
+♡︎ [𝗛𝗲𝗮𝗿𝘁𝟬𝗳𝗚𝗼𝗹𝗱](https://github.com/Heart0fGold) 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 [𝐃𝐚𝐧𝐢𝐞𝐥](https://github.com/Ham-milton)
 
 𝘏𝘪 𝘭𝘢𝘥, 𝘐 𝘧𝘦𝘦𝘭 𝘳𝘦𝘢𝘭𝘭𝘺 𝘨𝘭𝘢𝘥 𝘵𝘰 𝘩𝘢𝘷𝘦 𝘺𝘰𝘶 𝘢𝘴 𝘢 𝘧𝘳𝘪𝘦𝘯𝘥.
 
