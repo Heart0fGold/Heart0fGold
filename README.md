@@ -58,8 +58,7 @@ $\color{#F7E6BB}{\text{The Four Seasons:}}$ $\color{#F4D578}{\text{Winter by Ant
 <a href="https://github.com/pt-heavyfictkin">@Pt-heavyfictkin</a> <a href="https://github.com/music-town">@Music-town</a> <a href="https://github.com/piddlesjet">@Piddlesjet</a> <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> <a href="https://github.com/bug-town">@Bug-town</a>
 
 <p align="center">
-<a href="https://github.com/Knox-Event">@Knox-Event</a>
-
+<a href="https://github.com/Knox-Event">@Knox-Event</a> <a href=" https://github.com/marvelous-pt">@Marvelous-pt</a>
    
   </tr>
 </table>
