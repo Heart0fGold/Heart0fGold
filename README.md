@@ -29,7 +29,27 @@
 $\color{#E3DEA4}{꒰\space God\space 's\space Sleepiest\space Soldier\space ꒱}$
 
 
+<table>
+  <tr>
+    <td>
+       
 
+
+
+<p align="center">
+<a href="https://github.com/pt-walk-of-fame">@Pt-walk-of-fame</a> <a href="https://github.com/title-town">@Title-town</a>  <a href="https://github.com/pt-medals">@Pt-medals</a> <a href="https://github.com/ponytown-nominations">@Ponytown-nominations</a>
+
+<p align="center">
+<a href="https://github.com/ponychievements">@Ponychievements</a> <a href="https://github.com/pt-fashion">@Pt-fashion</a> <a href="https://github.com/pt-everypony">@Pt-everypony</a> <a href="https://github.com/cosplaytown">@Cosplaytown</a>
+
+<p align="center">
+<a href="https://github.com/pt-nominations">@Pt-nominations</a> <a href="https://github.com/folktown">@Folktown</a> <a href="https://github.com/Ponytowns-rewards">@Ponytowns-rewards</a> <a href="https://github.com/kin-town">@Kin-town</a>
+
+<p align="center">
+<a href="https://github.com/pt-heavyfictkin">@Pt-heavyfictkin</a> <a href="https://github.com/music-town">@Music-town</a> <a href="https://github.com/piddlesjet">@Piddlesjet</a> <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> <a href="https://github.com/bug-town">@Bug-town</a>
+
+  </tr>
+</table>
 
                                                                                                                                                                                                                                                            
 </p>
@@ -41,13 +61,6 @@ $\color{#ED9040}{꒰\ Previously\ known\ as\ GitHub\ user\ @D4rktheJohtonian\ �
 
 #
 
-
-<details closed>
-  <summary>$\color{#EFBB55}{･\ ⟢\ ⋮\ Titles\ ◞ ☆}$</summary>
-
-
-<p align="center"> 
-  <a href="https://github.com/pt-walk-of-fame">@Pt-walk-of-fame</a> <a href="https://github.com/title-town">@Title-town</a>  <a href="https://github.com/pt-medals">@Pt-medals</a> <a href="https://github.com/ponytown-nominations">@Ponytown-nominations</a> <a href="https://github.com/ponychievements">@Ponychievements</a> <a href="https://github.com/pt-fashion">@Pt-fashion</a> <a href="https://github.com/pt-everypony">@Pt-everypony</a> <a href="https://github.com/cosplaytown">@Cosplaytown</a> <a href="https://github.com/pt-nominations">@Pt-nominations</a> <a href="https://github.com/folktown">@Folktown</a> <a href="https://github.com/Ponytowns-rewards">@Ponytowns-rewards</a> <a href="https://github.com/kin-town">@Kin-town</a> <a href="https://github.com/pt-heavyfictkin">@Pt-heavyfictkin</a> <a href="https://github.com/music-town">@Music-town</a> <a href="https://github.com/piddlesjet">@Piddlesjet</a> <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> <a href="https://github.com/bug-town">@Bug-town</a>
 
 
 
