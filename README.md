@@ -41,6 +41,9 @@ $\color{#EFBB55}{Titles}$
 <p align="center">
 $\color{#F7E6BB}{\text{Ponytown's}}$ $\color{#F4D578}{\text{Karl}}$ $\color{#F2B741}{\text{and}}$ $\color{#E99A3D}{\text{Michel}}$ $\color{#D67E2E}{\text{Ney}}$
 
+<p align="center">
+$\color{#F7E6BB}{\text{The Four Seasons:}}$ $\color{#F4D578}{\text{Winter by Antonio}}$ $\color{#F2B741}{\text{Vivaldi and kin}}$ $\color{#E99A3D}{\text{of Ethan}}$ $\color{#D67E2E}{\text{(Pokémon)}}$
+
 
 <p align="center">
 <a href="https://github.com/pt-walk-of-fame">@Pt-walk-of-fame</a> <a href="https://github.com/title-town">@Title-town</a>  <a href="https://github.com/pt-medals">@Pt-medals</a> <a href="https://github.com/ponytown-nominations">@Ponytown-nominations</a>
@@ -54,6 +57,10 @@ $\color{#F7E6BB}{\text{Ponytown's}}$ $\color{#F4D578}{\text{Karl}}$ $\color{#F2B
 <p align="center">
 <a href="https://github.com/pt-heavyfictkin">@Pt-heavyfictkin</a> <a href="https://github.com/music-town">@Music-town</a> <a href="https://github.com/piddlesjet">@Piddlesjet</a> <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> <a href="https://github.com/bug-town">@Bug-town</a>
 
+<p align="center">
+<a href="https://github.com/Knox-Event">@Knox-Event</a>
+
+   
   </tr>
 </table>
 
