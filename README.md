@@ -34,8 +34,12 @@ $\color{#E3DEA4}{꒰\space God\space 's\space Sleepiest\space Soldier\space ꒱}
     <td>
        
 
-
+<p align="center">
 $\color{#EFBB55}{Titles}$
+
+
+<p align="center">
+$\color{#F7E6BB}{\text{Ponytown's}}$ $\color{#F4D578}{\text{Karl}}$ $\color{#F2B741}{\text{and}}$ $\color{#E99A3D}{\text{Michel}}$ $\color{#D67E2E}{\text{Ney}}$
 
 
 <p align="center">
