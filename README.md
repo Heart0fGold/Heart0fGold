@@ -35,6 +35,8 @@ $\color{#E3DEA4}{꒰\space God\space 's\space Sleepiest\space Soldier\space ꒱}
        
 
 
+$\color{#EFBB55}{Titles}$
+
 
 <p align="center">
 <a href="https://github.com/pt-walk-of-fame">@Pt-walk-of-fame</a> <a href="https://github.com/title-town">@Title-town</a>  <a href="https://github.com/pt-medals">@Pt-medals</a> <a href="https://github.com/ponytown-nominations">@Ponytown-nominations</a>
